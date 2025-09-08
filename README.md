@@ -1,2 +1,2 @@
-# faculdade
+# PROJETC BYTE INVENTORY MANAGEMENT
 My college exam project INVENTORY MANAGEMENT
